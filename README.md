@@ -65,7 +65,7 @@ This mechanism is rule-based and does not require machine learning models or an 
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/buibob120404/adaptive-vocabulary-trainer.git
+git clone https://github.com/bui-bob/adaptive-vocabulary-trainer.git
 cd adaptive-vocabulary-trainer
 ```
 
@@ -138,4 +138,4 @@ The application has been locally tested on Windows with Python 3.13. Occasional 
 
 Bui Bob
 
-GitHub: https://github.com/buibob120404
+GitHub: https://github.com/bui-bob
